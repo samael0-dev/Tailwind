@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tailwind CSS</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link href="./src/output.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <div class="dark:bg-linear-to-br dark:from-gray-600 dark:to-black bg-linear-to-br from-cyan-300 to-blue-950">
+            <div>
+                <div class="bg-amber-50 text-[60px] text-center max-xl:mb-7 rounded-[60px] border-4 italic">Summary of what I have learned in Tailwind CSS! </div>
+            </div>
+
+          <div class="grid xl:grid-cols-4 gap-7 content-center xl:h-screen max-xl:w-80 max-xl:justify-self-center">
+
+              <div class="italic shadow-[37px_27px_29px_6px_rgba(0,_0,_0,_0.8)] xl:flex xl:justify-center xl:items-center bg-linear-to-br from-blue-300 to-blue-900 rounded-[30px] h-56 border-4 xl:m-2.5 xl:hover:rotate-y-[180deg] xl:hover:duration-[1s] xl:transition-transform xl:duration-1000 transform-3d">
+                    <div class="max-xl:text-center max-xl:bg-amber-50 max-xl:rounded-t-3xl max-xl:w-[312px] max-xl:border-b-4 absolute text-3xl xl:backface-hidden">
+                        Dark Mode
+                    </div>
+                    <div class="w-[100px] max-xl:w-75 max-xl:h-50 max-xl:content-center max-xl:text-center xl:backface-hidden xl:rotate-y-180">
+                        Learnt how to apply Dark mode in this website using Tailwind CSS.
+                    </div>
+              </div>
+
+              <div class="italic shadow-[37px_27px_29px_6px_rgba(0,_0,_0,_0.8)] xl:flex xl:justify-center xl:items-center bg-linear-to-br from-blue-800 to-blue-900 rounded-[30px] h-56 border-4 xl:m-2.5 xl:hover:rotate-y-[180deg] xl:hover:duration-[1s] xl:transition-transform xl:duration-1000 transform-3d">
+                    <div class="max-xl:text-center max-xl:bg-amber-50 max-xl:rounded-t-3xl max-xl:w-[312px] max-xl:border-b-4 absolute text-3xl xl:backface-hidden">
+                        Responsive Design
+                    </div>
+                    <div class="w-[100px] max-xl:w-75 max-xl:h-50 max-xl:content-center max-xl:text-center xl:backface-hidden xl:rotate-y-180">
+                        Learnt how to apply responsiveness in this website using Tailwind CSS.
+                    </div>
+              </div>
+
+              <div class="italic shadow-[37px_27px_29px_6px_rgba(0,_0,_0,_0.8)] xl:flex xl:justify-center xl:items-center bg-linear-to-br from-blue- to-blue-500 rounded-[30px] h-56 border-4 xl:m-2.5 xl:hover:rotate-y-[180deg] xl:hover:duration-[1s] xl:transition-transform xl:duration-1000 transform-3d">
+                    <div class="max-xl:text-center max-xl:bg-amber-50 max-xl:rounded-t-3xl max-xl:w-[312px] max-xl:border-b-4 absolute text-3xl xl:backface-hidden">
+                        CSS Layout
+                    </div>
+                    <div class="w-[100px] max-xl:w-75 max-xl:h-50 max-xl:content-center max-xl:text-center xl:backface-hidden xl:rotate-y-180">
+                        Learnt about layouts provided by Tailwind CSS.
+                    </div>
+              </div>
+
+              <div class="italic shadow-[37px_27px_29px_6px_rgba(0,_0,_0,_0.8)] xl:flex xl:justify-center xl:items-center bg-linear-to-br from-blue-600 to-blue-900 rounded-[30px] h-56 border-4 xl:m-2.5 xl:hover:rotate-y-[180deg] xl:hover:duration-[1s] xl:transition-transform xl:duration-1000 transform-3d">
+                    <div class="max-xl:text-center max-xl:bg-amber-50 max-xl:rounded-t-3xl max-xl:w-[312px] max-xl:border-b-4 absolute text-3xl xl:backface-hidden">
+                        Transitions
+                    </div>
+                    <div class="w-[100px] max-xl:w-75 max-xl:h-50 max-xl:content-center max-xl:text-center xl:backface-hidden xl:rotate-y-180">
+                        Learnt how to apply transitions in Tailwind CSS.
+                    </div>
+              </div>
+          </div>
+          <footer class="bg-black text-white flex flex-col border-white border-t-2 h-[100px] max-xl:mt-10 italic text-center items-center content-center"><button id="toggleDark" class="italic w-[110px] m-2 cursor-pointer border-2 rounded-3xl p-2.5 hover:bg-white hover:transition hover:duration-500 hover:text-black duration-500" onclick="document.body.classList.toggle('dark');">Dark Mode</button><div>Created by Arnab</div></footer>
+        </div>
+    </body>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () =>{
+        const toggleDark = document.getElementById('toggleDark');
+        toggleDark.addEventListener('click', function() {
+          if(document.documentElement.classList.contains('dark')) {
+            document.documentElement.classList.remove('dark');
+            alert("Dark Mode OFF");
+          }
+          else {
+            document.documentElement.classList.add('dark');
+            alert("Dark Mode ON");
+          }
+          
+        });
+      });
+    </script>
+</html>
